@@ -1,0 +1,20 @@
+services:
+  # The development environment
+  dev:
+    build:
+      context: .
+      dockerfile: dev.Dockerfile
+    container_name: oidc2js-dev
+    stdin_open: true
+    tty: true
+    volumes:
+      - .:/src:rw
+
+  # The build service
+  build:
+    build:
+      context: .
+      dockerfile: build.Dockerfile
+    container_name: oidc2js-build
+    volumes:
+      - ./dist:/src/dist:rw

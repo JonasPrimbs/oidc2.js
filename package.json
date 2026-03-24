@@ -1,0 +1,43 @@
+{
+  "name": "oidc2.js",
+  "version": "0.2.0",
+  "description": "The JavaScript Library for OIDC²",
+  "keywords": [
+    "oidc",
+    "OpenID Connect",
+    "oauth",
+    "e2e",
+    "identity",
+    "authentication"
+  ],
+  "homepage": "https://github.com/JonasPrimbs/oidc2.js#readme",
+  "bugs": {
+    "url": "https://github.com/JonasPrimbs/oidc2.js/issues"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "Jonas Primbs",
+    "email": "mail@jonasprimbs.de",
+    "url": "https://github.com/JonasPrimbs"
+  },
+  "files": [
+    "dist"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JonasPrimbs/oidc2.js.git"
+  },
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "dpop": "^2.1.1",
+    "jose": "^6.2.2"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.2"
+  }
+}
